@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 
 // Change this URL after deploying backend to Render
-const API_URL = "https://network-ids-dari.onrender.com/";
+const API_URL = "https://network-ids-dari.onrender.com";
 
 export default function App() {
   const [pcapData, setPcapData] = useState(null);
